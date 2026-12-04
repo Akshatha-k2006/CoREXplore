@@ -1,0 +1,1 @@
+The session held from Dec 1 to 4 about GIT and GITHUB was useful. I learnt the difference between merge , squash ,rebase which was confusing in the beginning but now its clear. Also this session helped me understand commands and their actual use.
